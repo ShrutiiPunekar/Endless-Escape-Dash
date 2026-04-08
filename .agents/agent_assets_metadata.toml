@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "aGSzaJEc-X5S-yZmV-X53"
+uri = "file://dashup-3d-game.tar.gz"
+type = "unspecified"
+title = "DashUp 3D: Endless Escape — Project Files"
