@@ -22,8 +22,6 @@ export function useGame(): UseGameReturn {
   const [highScore, setHighScore] = useState(() =>
     parseInt(localStorage.getItem("dashup3d_highscore") || "0", 10)
   );
-  const [webglError, setWebglError] = useState(false);
-
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
