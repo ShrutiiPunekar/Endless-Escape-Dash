@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "DashUp 3D: Endless Escape"
+version = "1.0.0"
+id = "artifacts/dashup-3d"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25334
+
+[services.development]
+run = "pnpm --filter @workspace/dashup-3d run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/dashup-3d", "run", "build" ]
+publicDir = "artifacts/dashup-3d/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25334"
+BASE_PATH = "/"

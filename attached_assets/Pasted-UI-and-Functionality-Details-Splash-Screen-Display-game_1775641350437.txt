@@ -1,0 +1,102 @@
+UI and Functionality Details:
+
+Splash Screen:
+
+* Display game title "DashUp 3D: Endless Escape" in center
+* Add subtle animation (fade-in or scale effect)
+* Show "Tap to Continue" text blinking
+* On tap/click → go to Menu screen
+
+Menu Screen:
+
+* Show game title at top
+* Add "Start Game" button (large, centered)
+* Add "High Score" text (retrieve from localStorage)
+* Add "Sound Toggle" button (ON/OFF switch)
+* Add simple background animation (moving ground or particles)
+* Buttons should have hover and click effects (scale or color change)
+
+Game Screen:
+
+* Player:
+
+  * Represent as a 3D cube
+  * Positioned slightly above ground
+  * Automatically moves forward (camera follows player)
+* Ground:
+
+  * Infinite scrolling effect (looped plane or moving texture)
+* Obstacles:
+
+  * Spawn randomly at intervals
+  * Move toward player
+  * Different sizes for variation
+* Controls:
+
+  * Spacebar / tap → jump
+  * Double tap → higher jump
+  * Smooth gravity-based jump physics
+* Camera:
+
+  * Follow player smoothly from behind
+* UI Overlay:
+
+  * Score displayed at top center
+  * Pause button at top right
+* Pause Functionality:
+
+  * Freeze game movement
+  * Show resume button
+
+Game Mechanics:
+
+* Score increases continuously over time
+* Game speed increases gradually (difficulty scaling)
+* Detect collision between player and obstacles
+* On collision:
+
+  * Stop game
+  * Play game over animation (player falls or stops)
+
+Game Over Screen:
+
+* Display "Game Over" text
+* Show:
+
+  * Final Score
+  * High Score (update if new high score)
+* Buttons:
+
+  * Restart (restarts game instantly)
+  * Back to Menu
+* Add small animation (fade-in panel)
+
+Data Storage:
+
+* Store high score using localStorage
+* Load high score on game start
+
+Audio (optional but preferred):
+
+* Jump sound
+* Game over sound
+* Toggle sound ON/OFF from menu
+
+Visual Style:
+
+* Minimalistic 3D look
+* Use solid colors (no external assets)
+* Smooth transitions between screens
+* Consistent color theme (dark background + bright player/obstacles)
+
+Performance:
+
+* Use requestAnimationFrame loop
+* Optimize object creation (reuse objects if possible)
+* Ensure smooth gameplay on mobile
+
+Mobile Support:
+
+* Tap input for jump
+* Responsive canvas size
+* Works on both desktop and mobile browsers
